@@ -1,8 +1,12 @@
 # Hi, I'm Lior Elis 👋
 
-**Treasury Operations Team Lead at Candex** · Process improvement & automation · Ramat Gan, Israel
+**Treasury Operations Team Lead** · Focus: Technical Solutions & AI Implementation · Ramat Gan, Israel
 
-I lead a Treasury Operations team of seven, supporting around 8,000 payments a month across more than 100 bank accounts. Most of my work is hands-on with business systems: Zendesk triggers, automations and routing, NetSuite saved searches and reports for payment controls and reconciliations, bank-file (MT940) investigations with IT, banks and vendors, and system training in English.
+I lead a Treasury Operations team at Candex. My work sits between finance operations and business systems: I solve problems in the tools a payments operation relies on, and I improve and automate the processes around them.
+
+- **Business systems:** configuring Zendesk triggers, automations, views and routing; building NetSuite saved searches and reports for payment controls and reconciliations.
+- **Troubleshooting:** investigating bank-file (MT940) and ingestion issues with IT, banks and vendors.
+- **Process improvement & automation:** analyzing where manual work can be automated, supporting bank-automation testing through production, documenting processes and delivering system training in English.
 
 ## What I'm building
 
